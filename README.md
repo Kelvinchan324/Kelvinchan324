@@ -7,7 +7,7 @@
 *Physics taught me to ask why. Engineering taught me to find out.*
 
 [![Personal 3D Portfolio](https://img.shields.io/badge/3D_Portfolio-kelvinchanchikit.com-0ea5e9?style=for-the-badge&logo=googlechrome&logoColor=white)](https://kelvinchanchikit.com/)
-[![Design Portfolio](https://img.shields.io/badge/Design_Portfolio-13_Engineered_Systems-e06319?style=for-the-badge)](https://kelvinchanchikit.com/design-portfolio/)
+[![Design Portfolio](https://img.shields.io/badge/Design_Portfolio-13_Engineered_Systems-e06319?style=for-the-badge)](https://kelvinchan324.github.io/engineering-portfolio/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Kelvin_Chan-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/kelvin-chan-chi-kit/)
 [![ROBO-HIRE](https://img.shields.io/badge/ROBO--HIRE-airb.hk-10b981?style=for-the-badge)](https://airb.hk/)
 [![ROBOARM Contest](https://img.shields.io/badge/ROBOARM_Contest-2026%2F27-ef4444?style=for-the-badge)](https://kelvinchan324.github.io/ENGG1101-ROBOARM-Contest/)
@@ -32,7 +32,8 @@
 
 | Project | Highlights | Links |
 | :--- | :--- | :--- |
-| **Interactive 3D & Design Portfolios** | Playable Three.js cosmic universe + CERN accelerator track, 8 Blender-rigged robots, live browser CAD/MuJoCo simulators & 13-project Design Review web dossier | [3D Universe](https://kelvinchanchikit.com/) · [Design Portfolio](https://kelvinchanchikit.com/design-portfolio/) · [Repo](https://github.com/Kelvinchan324/kelvin-personal-website) |
+| **Interactive 3D Portfolio** | Playable Three.js cosmic universe + CERN accelerator track, 8 Blender-rigged robots & live browser CAD/MuJoCo simulators | [3D Universe](https://kelvinchanchikit.com/) · [Repo](https://github.com/Kelvinchan324/kelvin-personal-website) |
+| **Design & Engineering Portfolio** | Dedicated web dossier showcasing 13 robotics, sim-to-real RL, mechanical CAD, KiCad PCB & physics instrumentation projects | [Live Dossier](https://kelvinchan324.github.io/engineering-portfolio/) · [Repo](https://github.com/Kelvinchan324/engineering-portfolio) |
 | **ARGUS Telepresence** | Supervised multi-robot cockpit mapping VR, bimanual leader-follower arms & haptic footpedals across Robot-AR, Aloha Mini, Unitree Go2 & Pupper V3 (`HKU × HKSTP Ideation`) | [Live Showcase](https://kelvinchan324.github.io/ARGUS/) · [Public Repo](https://github.com/Kelvinchan324/ARGUS) · [Robot Stack](https://github.com/Kelvinchan324/Robot-AR-MiniPC) |
 | **MicroDuck Balance Board RL** | MuJoCo Warp RL (`mjlab` + `rsl_rl`) & hardware bring-up training a 15-DOF MicroDuck biped to balance on a seesaw / rola-bola (`65D→15D` ONNX on Radxa Zero 3W) | [Repo & Demos](https://github.com/Kelvinchan324/microduck-balance-board-rl) |
 | **Pupper V3 RL & Modular Add-Ons** | Hardware-verified upright baseline & pure **inverted (180°-rolled) locomotion RL** (MuJoCo MJX + Brax PPO), plus rear robot arm & jetpack add-on concepts | [Public 3D Showcase](https://kelvinchan324.github.io/pupper-v3-research/) *(Private Lab Repo)* |
@@ -46,7 +47,7 @@
 
 ## Hardware & Mechanical Design Highlights
 
-> View full CAD renders, custom KiCad schematics, and real-world test photos on the interactive **[Design & Engineering Portfolio →](https://kelvinchanchikit.com/design-portfolio/)**
+> View full CAD renders, custom KiCad schematics, and real-world test photos on the interactive **[Design & Engineering Portfolio →](https://kelvinchan324.github.io/engineering-portfolio/)** ([Repo](https://github.com/Kelvinchan324/engineering-portfolio))
 
 - **Scintillator & GM Counter Radiation Detector (HKUST FYP):** Custom dual-ESP32 KiCad PCB (+600% display area in the same footprint, +180% battery life), TPU/PLA protective housing, and a directional SiPM plastic scintillator (`R² = 0.948`) on a ball-screw & yaw scanning stage.
 - **Aerial-Ground Robot 1 — Long-Range VTOL Delivery (*Meituan Champion*):** Hybrid VTOL (`3 kg` payload, `< 1 m × 1 m` takeoff), `70 kg` / `10 km/h` independent-steering carbon-fiber base (`22 Nm` geared steering modules), and a `±0.05 mm` stepper SCARA arm.
