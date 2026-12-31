@@ -22,9 +22,9 @@
 
 ## About Me
 
-- **Currently:** MPhil Student in Robotics at **HKU RoboCPS Lab** (Department of Data & Systems Engineering), researching sim-to-real reinforcement learning (**MuJoCo Warp / MJX**, **Brax / RSL-RL**, **ONNX**), multi-robot telepresence (**ARGUS**, *HKU × HKSTP Ideation*), custom electromechanical systems, and desktop companion robots.
+- **Currently:** MPhil Student in Robotics at **HKU RoboCPS Lab** (Department of Data & Systems Engineering). My research runs two tracks: a **symmetric modular wheel-legged quadruped** for bilateral, fault-tolerant locomotion, and an **independent-steering wheelchair with a cable-driven glove**. Side builds: desktop companion robots and sim-to-real tooling.
 - **Research & Engineering Background:** BSc in Physics with a Minor in Astrophysics & Cosmology (**HKUST**), former **CERN EP R&D** Summer Research Student (ALICE cavern UAV localization & MiniPIX Timepix3 radiation sensing), **CityUHK** Research Assistant (automated metal SLS additive manufacturing test systems), **Hong Kong Observatory** placement student (GM radiation instrumentation & ESP32 IoT), and **HKUST Robotics Team** leader (Robocon & UAV).
-- **Teaching & Community:** Active Learning Teaching Assistant for **HKU ENGG1101** (creator of *ROBOARM Contest: Domination of the Nine Squares*, custom 3D-printed 5-DOF robot arm & 2-axis YOLO tracker), **DDC Academy** Interstellar Satellite Science Teacher (CanSat / CubeSat), Official Judging Panel member at **HKU Robotics Hackathon 2026**, and founder of **ROBO-HIRE (`airb.hk`)** for live robotics deployments across Hong Kong.
+- **Teaching & Community:** Former Teaching Assistant for **HKU ENGG1101** (creator of *ROBOARM Contest: Domination of the Nine Squares*, custom 3D-printed 5-DOF robot arm & 2-axis YOLO tracker), **DDC Academy** Interstellar Satellite Science Teacher (CanSat / CubeSat), Official Judging Panel member at **HKU Robotics Hackathon 2026**, and founder of **ROBO-HIRE (`airb.hk`)** for live robotics deployments across Hong Kong.
 
 ---
 
