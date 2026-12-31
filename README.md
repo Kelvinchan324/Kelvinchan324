@@ -47,7 +47,50 @@
 
 ## Hardware & Mechanical Design Highlights
 
-> View full CAD renders, custom KiCad schematics, and real-world test photos on the interactive **[Design & Engineering Portfolio →](https://kelvinchan324.github.io/engineering-portfolio/)** ([Repo](https://github.com/Kelvinchan324/engineering-portfolio))
+> View all 13 projects with full CAD renders, KiCad schematics, and lab/field test galleries on the interactive **[Design & Engineering Portfolio →](https://kelvinchan324.github.io/engineering-portfolio/)** ([Repo](https://github.com/Kelvinchan324/engineering-portfolio))
+
+<table>
+  <tr>
+    <td align="center" width="33%">
+      <a href="https://kelvinchan324.github.io/engineering-portfolio/#p02">
+        <img src="https://raw.githubusercontent.com/Kelvinchan324/engineering-portfolio/main/assets/microduck-sim.gif" alt="MicroDuck Balance Board RL in MuJoCo Warp" width="100%" />
+      </a>
+      <br/><sub><b>MicroDuck Balance RL</b> · MuJoCo Warp</sub>
+    </td>
+    <td align="center" width="33%">
+      <a href="https://kelvinchan324.github.io/engineering-portfolio/#p01">
+        <img src="https://raw.githubusercontent.com/Kelvinchan324/engineering-portfolio/main/assets/argus-cockpit.jpg" alt="ARGUS Multi-Robot Telepresence Cockpit" width="100%" />
+      </a>
+      <br/><sub><b>ARGUS Telepresence</b> · HKU × HKSTP</sub>
+    </td>
+    <td align="center" width="33%">
+      <a href="https://kelvinchan324.github.io/engineering-portfolio/#p08">
+        <img src="https://raw.githubusercontent.com/Kelvinchan324/engineering-portfolio/main/assets/ag1-prototype.png" alt="Aerial-Ground VTOL Delivery System" width="100%" />
+      </a>
+      <br/><sub><b>Aerial-Ground VTOL</b> · Meituan Champion</sub>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="33%">
+      <a href="https://kelvinchan324.github.io/engineering-portfolio/#p09">
+        <img src="https://raw.githubusercontent.com/Kelvinchan324/engineering-portfolio/main/assets/ag2-cad.png" alt="6-Wheel Mars-Rover Radiation Safety Robot" width="100%" />
+      </a>
+      <br/><sub><b>6WD Radiation Rover</b> · 75° Slope · AR4 Arm</sub>
+    </td>
+    <td align="center" width="33%">
+      <a href="https://kelvinchan324.github.io/engineering-portfolio/#p10">
+        <img src="https://raw.githubusercontent.com/Kelvinchan324/engineering-portfolio/main/assets/em-lab-rig.jpg" alt="10 T Electromagnet Soft Composite Rig" width="100%" />
+      </a>
+      <br/><sub><b>10 T Electromagnet Rig</b> · 600 N Frame</sub>
+    </td>
+    <td align="center" width="33%">
+      <a href="https://kelvinchan324.github.io/engineering-portfolio/#p12">
+        <img src="https://raw.githubusercontent.com/Kelvinchan324/engineering-portfolio/main/assets/cern-blimp-yolo.png" alt="CERN ALICE Cavern Blimp YOLOv8 Localization" width="100%" />
+      </a>
+      <br/><sub><b>CERN ALICE Blimp</b> · 99.5% mAP@0.5</sub>
+    </td>
+  </tr>
+</table>
 
 - **Scintillator & GM Counter Radiation Detector (HKUST FYP):** Custom dual-ESP32 KiCad PCB (+600% display area in the same footprint, +180% battery life), TPU/PLA protective housing, and a directional SiPM plastic scintillator (`R² = 0.948`) on a ball-screw & yaw scanning stage.
 - **Aerial-Ground Robot 1 — Long-Range VTOL Delivery (*Meituan Champion*):** Hybrid VTOL (`3 kg` payload, `< 1 m × 1 m` takeoff), `70 kg` / `10 km/h` independent-steering carbon-fiber base (`22 Nm` geared steering modules), and a `±0.05 mm` stepper SCARA arm.
