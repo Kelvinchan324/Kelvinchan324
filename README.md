@@ -21,7 +21,7 @@
 
 ## About Me
 
-- **Currently:** MPhil Student in Robotics at **HKU RoboCPS Lab** (Department of Data & Systems Engineering), building hardware, sensing, and teleoperation interfaces that let mobile robots learn from and operate in the real world.
+- **Currently:** MPhil Student in Robotics at **HKU RoboCPS Lab** (Department of Data & Systems Engineering), building sim-to-real reinforcement learning policies (MuJoCo Warp / ONNX), desktop companion robots, sensing hardware, and multi-robot teleoperation interfaces.
 - **Background:** BSc in Physics with a Minor in Astrophysics & Cosmology (**HKUST**), former **CERN EP R&D Summer Research Student** (ALICE cavern blimp localization & radiation sensing), **Hong Kong Observatory** placement student, and **HKUST Robotics Team** leader (Robocon & UAV).
 - **Teaching & Community:** Teaching Assistant for **HKU ENGG1101** (creator of *ROBOARM Contest: Domination of the Nine Squares*, custom 3D-printed robot arm & YOLO tracker curriculum), Judge at **HKU Robotics Hackathon 2026**, and founder of **ROBO-HIRE (`airb.hk`)** for live robotics demos across Hong Kong.
 
@@ -32,6 +32,8 @@
 | Project | Highlights | Links |
 | :--- | :--- | :--- |
 | **Interactive 3D Portfolio** | Playable Three.js cosmic universe + CERN accelerator track, 8 Blender-rigged robots & live browser CAD/MuJoCo simulators | [Live Site](https://kelvinchanchikit.com/) · [Repo](https://github.com/Kelvinchan324/kelvin-personal-website) |
+| **Microduck Balance Board Lab** | MuJoCo Warp RL (`mjlab` + `rsl_rl`) & hardware bring-up training a 15-DOF MicroDuck biped to balance on a seesaw / rola-bola (`65D→15D` ONNX) | [Repo & Demos](https://github.com/Kelvinchan324/microduck-balance-board-rl) |
+| **Mew Companion Robot** | Mew-inspired 3-DOF desktop companion robot with Radxa ZERO 3W, Microduck HAT, 3× HD-1910 neck drive, IMX219 camera & VL53L5CX ToF | [Live Showcase](https://kelvinchan324.github.io/mew-companion/) · [Build Log](https://github.com/Kelvinchan324/mew-companion) |
 | **ARGUS** | Multi-robot telepresence cockpit mapping VR, leader-follower arms & foot pedals to diverse robot bodies (`HKU × HKSTP Ideation`) | [Collaboration](https://github.com/Kelvinchan324/ARGUS-collaboration) · [Robot Stack](https://github.com/Kelvinchan324/Robot-AR-MiniPC) |
 | **CERN Blimp Detection & 3D Localization** | Custom YOLOv8 (`99.5% mAP@0.5`) + multi-camera 3D triangulation for the Windreiter blimp in CERN's ALICE cavern + 29-page EP R&D report | [Repo & PDF](https://github.com/Kelvinchan324/CERN-Blimp-Detection) |
 | **HKU ENGG1101 Hardware & Competition** | Custom 3D-printed 5-DOF robot arm, MuJoCo web sim, 2-axis YOLO camera tracker & *Domination of the Nine Squares* contest | [Robot Arm](https://github.com/Kelvinchan324/STS3215-5DOF-Robot-Arm) · [Sim](https://kelvinchan324.github.io/robot-arm-simulation/) · [YOLO Tracker](https://github.com/Kelvinchan324/YOLO_tracker) · [Contest](https://kelvinchan324.github.io/ENGG1101-ROBOARM-Contest/) |
@@ -58,6 +60,8 @@
 ![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white)
 ![YOLOv8](https://img.shields.io/badge/YOLOv8-00FFFF?style=flat-square&logo=yolo&logoColor=black)
 ![MuJoCo](https://img.shields.io/badge/MuJoCo-1E293B?style=flat-square)
+![ONNX](https://img.shields.io/badge/ONNX-005CED?style=flat-square&logo=onnx&logoColor=white)
+![ROS 2](https://img.shields.io/badge/ROS_2-22314E?style=flat-square&logo=ros&logoColor=white)
 ![Three.js](https://img.shields.io/badge/Three.js-000000?style=flat-square&logo=threedotjs&logoColor=white)
 ![Blender](https://img.shields.io/badge/Blender-F5792A?style=flat-square&logo=blender&logoColor=white)
 ![Fusion 360](https://img.shields.io/badge/Fusion_360-0696D7?style=flat-square&logo=autodesk&logoColor=white)
