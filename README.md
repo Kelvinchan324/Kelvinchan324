@@ -16,111 +16,183 @@
 
 [![Explore Kelvin's Interactive 3D Robotics & Physics Universe](https://raw.githubusercontent.com/Kelvinchan324/kelvin-personal-website/main/docs/readme-media/home-universe.png)](https://kelvinchanchikit.com/)
 
-**Click the cosmic ring above to launch [kelvinchanchikit.com](https://kelvinchanchikit.com/) in 3D!**
+**Click the cosmic ring above to fly through [kelvinchanchikit.com](https://kelvinchanchikit.com/) in 3D**
+
+<table>
+  <tr>
+    <td align="center" width="33%">
+      <a href="https://kelvinchanchikit.com/">
+        <img src="https://raw.githubusercontent.com/Kelvinchan324/kelvin-personal-website/main/docs/readme-media/engg1101-arm-spin.gif" alt="Inner Ring — Projects and 8 Robots" width="100%" />
+      </a>
+      <br/><b>Inner Ring · Projects</b>
+      <br/><sub>CMS detector core · 8 live 3D robots, ARGUS &amp; papers</sub>
+    </td>
+    <td align="center" width="33%">
+      <a href="https://kelvinchanchikit.com/">
+        <img src="https://raw.githubusercontent.com/Kelvinchan324/kelvin-personal-website/main/dist/assets/cern/accelerator-tunnel.webp" alt="Middle Ring — CERN Accelerator Journey" width="100%" />
+      </a>
+      <br/><b>Middle Ring · Journey</b>
+      <br/><sub>CERN LHC tunnel · 9 stops from HKUST &amp; HKO to HKU RoboCPS</sub>
+    </td>
+    <td align="center" width="33%">
+      <a href="https://kelvinchanchikit.com/">
+        <img src="https://raw.githubusercontent.com/Kelvinchan324/kelvin-personal-website/main/dist/assets/awards/meituan-challenge.webp" alt="Outer Ring — Life, Teaching and Awards" width="100%" />
+      </a>
+      <br/><b>Outer Ring · Life &amp; Awards</b>
+      <br/><sub>Deep space · 20 stops: Robocon, Meituan, Teaching &amp; Shows</sub>
+    </td>
+  </tr>
+</table>
 
 </div>
-
-- **Inner Ring (Atom · My Projects):** A photographic **CMS particle detector pit** surrounded by **8 interactive 3D robots** orbiting in real time alongside **ARGUS**, **YOLO Tracker**, **ENGG1101 Robot Arm**, and published research papers.
-- **Middle Ring (CERN Accelerator · My Journey):** A **CERN-inspired superconducting particle accelerator** winding through alpine mountains — tracing my 9-stop journey (`HKUST Robotics Team → HKO → HKUST Physics → CERN → DDC Academy → CityU → HKU → ROBO-HIRE → HKU RoboCPS Lab`).
-- **Outer Ring (Deep Space · My Life, Teaching & Awards):** A **Gargantua black hole, Saturn's rings, spiral galaxies, and shooting stars** hosting 20 stops across competitions, teaching, live Hong Kong robot shows, and research adventures.
 
 ---
 
 ## About Me
 
 - **Currently:** MPhil Student in Robotics at **HKU RoboCPS Lab** (Department of Data & Systems Engineering). My research runs two tracks: a **symmetric modular wheel-legged quadruped** for bilateral, fault-tolerant locomotion, and an **independent-steering wheelchair with a cable-driven glove**. Side builds: desktop companion robots and sim-to-real tooling.
-- **Research & Engineering Background:** BSc in Physics with a Minor in Astrophysics & Cosmology (**HKUST**), former **CERN EP R&D** Summer Research Student (ALICE cavern UAV localization & MiniPIX Timepix3 radiation sensing), **CityUHK** Research Assistant (automated metal SLS additive manufacturing test systems), **Hong Kong Observatory** placement student (GM radiation instrumentation & ESP32 IoT), and **HKUST Robotics Team** leader (Robocon & UAV).
-- **Teaching & Community:** Former Teaching Assistant for **HKU ENGG1101** (creator of *ROBOARM Contest: Domination of the Nine Squares*, custom 3D-printed 5-DOF robot arm & 2-axis YOLO tracker), **DDC Academy** Interstellar Satellite Science Teacher (CanSat / CubeSat), Official Judging Panel member at **HKU Robotics Hackathon 2026**, and founder of **ROBO-HIRE (`airb.hk`)** for live robotics deployments across Hong Kong.
+- **Background:** BSc Physics (Minor in Astrophysics, **HKUST**) · Former **CERN EP R&D** Summer Student · **CityUHK** RA · **Hong Kong Observatory** Placement · **HKUST Robotics Team** Leader.
+- **Teaching & Community:** Former Teaching Assistant for **HKU ENGG1101** (*ROBOARM Contest*, custom 5-DOF arm & YOLO tracker) · **DDC Academy** Satellite Teacher · **HKU Robotics Hackathon 2026** Judge · Founder of **ROBO-HIRE (`airb.hk`)**.
 
 ---
 
-## Featured Repositories & Live Platforms
+## Visual Project Showcase
 
-| Project | Highlights | Links |
-| :--- | :--- | :--- |
-| **Interactive 3D Portfolio** | Playable Three.js cosmic universe + CERN accelerator track, 8 Blender-rigged robots & live browser CAD/MuJoCo simulators | [3D Universe](https://kelvinchanchikit.com/) · [Repo](https://github.com/Kelvinchan324/kelvin-personal-website) |
-| **Design & Engineering Portfolio** | Dedicated web dossier showcasing 13 robotics, sim-to-real RL, mechanical CAD, KiCad PCB & physics instrumentation projects | [Live Dossier](https://kelvinchan324.github.io/engineering-portfolio/) · [Repo](https://github.com/Kelvinchan324/engineering-portfolio) |
-| **ARGUS Telepresence** | Supervised multi-robot cockpit mapping VR, bimanual leader-follower arms & haptic footpedals across Robot-AR, Aloha Mini, Unitree Go2 & Pupper V3 (`HKU × HKSTP Ideation`) | [Live Showcase](https://kelvinchan324.github.io/ARGUS/) · [Public Repo](https://github.com/Kelvinchan324/ARGUS) · [Robot Stack](https://github.com/Kelvinchan324/Robot-AR-MiniPC) |
-| **MicroDuck Balance Board RL** | MuJoCo Warp RL (`mjlab` + `rsl_rl`) & hardware bring-up training a 15-DOF MicroDuck biped to balance on a seesaw / rola-bola (`65D→15D` ONNX on Radxa Zero 3W) | [Repo & Demos](https://github.com/Kelvinchan324/microduck-balance-board-rl) |
-| **Pupper V3 RL & Modular Add-Ons** | Hardware-verified upright baseline & pure **inverted (180°-rolled) locomotion RL** (MuJoCo MJX + Brax PPO), plus rear robot arm & jetpack add-on concepts | [Public 3D Showcase](https://kelvinchan324.github.io/pupper-v3-research/) *(Private Lab Repo)* |
-| **Mew Companion Robot** | Mew-inspired 3-DOF desktop companion robot with Radxa Zero 3W, Microduck HAT, 3× HD-1910 neck drive, IMX219 camera & VL53L5CX ToF | [Live Showcase](https://kelvinchan324.github.io/mew-companion/) · [Build Log](https://github.com/Kelvinchan324/mew-companion) |
-| **HKU ENGG1101 Hardware Suite** | Fully 3D-printed 5-DOF STS3215 robot arm, browser MuJoCo IK simulator, 2-axis YOLO camera tracker (65-page guide) & *Domination of the Nine Squares* contest | [Robot Arm](https://github.com/Kelvinchan324/STS3215-5DOF-Robot-Arm) · [Sim](https://kelvinchan324.github.io/robot-arm-simulation/) · [YOLO Tracker](https://github.com/Kelvinchan324/YOLO_tracker) · [Contest](https://kelvinchan324.github.io/ENGG1101-ROBOARM-Contest/) |
-| **CERN Blimp Detection & 3D Localization** | Custom YOLOv8 (`99.5% mAP@0.5`) + multi-camera 3D triangulation for the Windreiter blimp in CERN's ALICE cavern + 29-page EP R&D report | [Repo & PDF](https://github.com/Kelvinchan324/CERN-Blimp-Detection) · [CERN CDS](https://cds.cern.ch/record/2908974) |
-| **IonTrail-One & Radiation Sensing** | Open ESP32-C3 Geiger–Müller & environmental monitor SDK + 23-page HKUST FYP paper (dual GM + SiPM scintillator spectroscopy & localization) | [IonTrail-One](https://github.com/Kelvinchan324/IonTrail-One) · [FYP Paper PDF](https://github.com/Kelvinchan324/IonTrail-One/blob/main/paper/hkust-multifunctional-radiation-monitoring-2025.pdf) |
-| **Computational Physics (PHYS 3142)** | RK4/Kepler planetary orbits, 6 periodic planar 3-body choreographies & 2D/3D Jupiter Trojan/Greek/Hilda asteroid camps | [Repo & GIFs](https://github.com/Kelvinchan324/PHYS3142_Final_project) |
-
----
-
-## Hardware & Mechanical Design Highlights
-
-> View all 13 projects with full CAD renders, KiCad schematics, and lab/field test galleries on the interactive **[Design & Engineering Portfolio →](https://kelvinchan324.github.io/engineering-portfolio/)** ([Repo](https://github.com/Kelvinchan324/engineering-portfolio))
+> Explore full CAD renders, KiCad schematics, and test photos on the **[Design & Engineering Portfolio →](https://kelvinchan324.github.io/engineering-portfolio/)** ([Repo](https://github.com/Kelvinchan324/engineering-portfolio))
 
 <table>
   <tr>
     <td align="center" width="33%">
-      <a href="https://kelvinchan324.github.io/engineering-portfolio/#p02">
-        <img src="https://raw.githubusercontent.com/Kelvinchan324/engineering-portfolio/main/assets/microduck-sim.gif" alt="MicroDuck Balance Board RL in MuJoCo Warp" width="100%" />
+      <a href="https://github.com/Kelvinchan324/microduck-balance-board-rl">
+        <img src="https://raw.githubusercontent.com/Kelvinchan324/engineering-portfolio/main/assets/microduck-sim.gif" alt="MicroDuck Balance Board RL" width="100%" />
       </a>
-      <br/><sub><b>MicroDuck Balance RL</b> · MuJoCo Warp</sub>
+      <br/><b>MicroDuck Balance RL</b>
+      <br/><sub>MuJoCo Warp · <code>65D→15D</code> ONNX</sub>
+      <br/><sub><a href="https://github.com/Kelvinchan324/microduck-balance-board-rl">Repo &amp; Demos</a> · <a href="https://kelvinchan324.github.io/engineering-portfolio/#p02">Dossier</a></sub>
     </td>
     <td align="center" width="33%">
-      <a href="https://kelvinchan324.github.io/engineering-portfolio/#p01">
-        <img src="https://raw.githubusercontent.com/Kelvinchan324/engineering-portfolio/main/assets/argus-cockpit.jpg" alt="ARGUS Multi-Robot Telepresence Cockpit" width="100%" />
+      <a href="https://kelvinchan324.github.io/ARGUS/">
+        <img src="https://raw.githubusercontent.com/Kelvinchan324/engineering-portfolio/main/assets/argus-cockpit.jpg" alt="ARGUS Multi-Robot Telepresence" width="100%" />
       </a>
-      <br/><sub><b>ARGUS Telepresence</b> · HKU × HKSTP</sub>
+      <br/><b>ARGUS Telepresence</b>
+      <br/><sub>VR + Dual Arms · HKU × HKSTP</sub>
+      <br/><sub><a href="https://kelvinchan324.github.io/ARGUS/">Live</a> · <a href="https://github.com/Kelvinchan324/ARGUS">Repo</a> · <a href="https://github.com/Kelvinchan324/Robot-AR-MiniPC">Robot Stack</a></sub>
     </td>
     <td align="center" width="33%">
-      <a href="https://kelvinchan324.github.io/engineering-portfolio/#p08">
-        <img src="https://raw.githubusercontent.com/Kelvinchan324/engineering-portfolio/main/assets/ag1-prototype.png" alt="Aerial-Ground VTOL Delivery System" width="100%" />
+      <a href="https://kelvinchan324.github.io/pupper-v3-research/">
+        <img src="https://raw.githubusercontent.com/Kelvinchan324/engineering-portfolio/main/assets/pupper-v3.jpg" alt="Pupper V3 Inverted RL" width="100%" />
       </a>
-      <br/><sub><b>Aerial-Ground VTOL</b> · Meituan Champion</sub>
+      <br/><b>Pupper V3 Inverted RL</b>
+      <br/><sub>180°-Rolled Gait · MJX + Brax</sub>
+      <br/><sub><a href="https://kelvinchan324.github.io/pupper-v3-research/">3D Showcase</a> · <a href="https://kelvinchan324.github.io/engineering-portfolio/#p03">Dossier</a></sub>
     </td>
   </tr>
   <tr>
     <td align="center" width="33%">
-      <a href="https://kelvinchan324.github.io/engineering-portfolio/#p09">
-        <img src="https://raw.githubusercontent.com/Kelvinchan324/engineering-portfolio/main/assets/ag2-cad.png" alt="6-Wheel Mars-Rover Radiation Safety Robot" width="100%" />
+      <a href="https://kelvinchan324.github.io/mew-companion/">
+        <img src="https://raw.githubusercontent.com/Kelvinchan324/engineering-portfolio/main/assets/mew-overview.png" alt="Mew Companion Robot" width="100%" />
       </a>
-      <br/><sub><b>6WD Radiation Rover</b> · 75° Slope · AR4 Arm</sub>
+      <br/><b>Mew Companion Robot</b>
+      <br/><sub>3-DOF Neck · Radxa 3W · ToF</sub>
+      <br/><sub><a href="https://kelvinchan324.github.io/mew-companion/">Live</a> · <a href="https://github.com/Kelvinchan324/mew-companion">Build Log</a></sub>
+    </td>
+    <td align="center" width="33%">
+      <a href="https://github.com/Kelvinchan324/YOLO_tracker">
+        <img src="https://raw.githubusercontent.com/Kelvinchan324/kelvin-personal-website/main/docs/readme-media/yolo-tracker-spin.gif" alt="HKU ENGG1101 Hardware Suite" width="100%" />
+      </a>
+      <br/><b>HKU ENGG1101 Hardware</b>
+      <br/><sub>5-DOF Arm · YOLO Tracker · Sim</sub>
+      <br/><sub><a href="https://github.com/Kelvinchan324/STS3215-5DOF-Robot-Arm">Arm</a> · <a href="https://kelvinchan324.github.io/robot-arm-simulation/">Sim</a> · <a href="https://github.com/Kelvinchan324/YOLO_tracker">YOLO</a> · <a href="https://kelvinchan324.github.io/ENGG1101-ROBOARM-Contest/">Contest</a></sub>
+    </td>
+    <td align="center" width="33%">
+      <a href="https://airb.hk/">
+        <img src="https://raw.githubusercontent.com/Kelvinchan324/kelvin-personal-website/main/docs/readme-media/dual-arm-demo.gif" alt="ROBO-HIRE Live Robotics Demos" width="100%" />
+      </a>
+      <br/><b>ROBO-HIRE (airb.hk)</b>
+      <br/><sub>Go2 · Aloha Mini · SO-101</sub>
+      <br/><sub><a href="https://airb.hk/">Visit Platform</a> · <a href="https://kelvinchan324.github.io/engineering-portfolio/#p06">Events</a></sub>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="33%">
+      <a href="https://kelvinchan324.github.io/engineering-portfolio/#p08">
+        <img src="https://raw.githubusercontent.com/Kelvinchan324/engineering-portfolio/main/assets/ag1-prototype.png" alt="Aerial-Ground VTOL Delivery System" width="100%" />
+      </a>
+      <br/><b>Aerial-Ground VTOL</b>
+      <br/><sub>3 kg VTOL · 70 kg Base · SCARA</sub>
+      <br/><sub><a href="https://kelvinchan324.github.io/engineering-portfolio/#p08">Meituan Champion →</a></sub>
+    </td>
+    <td align="center" width="33%">
+      <a href="https://kelvinchan324.github.io/engineering-portfolio/#p09">
+        <img src="https://raw.githubusercontent.com/Kelvinchan324/engineering-portfolio/main/assets/ag2-cad.png" alt="6WD Radiation Safety Rover" width="100%" />
+      </a>
+      <br/><b>6WD Radiation Rover</b>
+      <br/><sub>75° Slope · AR4 Arm · Drone Pad</sub>
+      <br/><sub><a href="https://kelvinchan324.github.io/engineering-portfolio/#p09">CAD &amp; Field Test →</a></sub>
     </td>
     <td align="center" width="33%">
       <a href="https://kelvinchan324.github.io/engineering-portfolio/#p10">
         <img src="https://raw.githubusercontent.com/Kelvinchan324/engineering-portfolio/main/assets/em-lab-rig.jpg" alt="10 T Electromagnet Soft Composite Rig" width="100%" />
       </a>
-      <br/><sub><b>10 T Electromagnet Rig</b> · 600 N Frame</sub>
+      <br/><b>10 T Magnet &amp; Optics Rigs</b>
+      <br/><sub>600 N Frame · 5 L Polarimetry</sub>
+      <br/><sub><a href="https://kelvinchan324.github.io/engineering-portfolio/#p10">10 T Rig</a> · <a href="https://kelvinchan324.github.io/engineering-portfolio/#p11">Water Rig</a></sub>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="33%">
+      <a href="https://github.com/Kelvinchan324/IonTrail-One">
+        <img src="https://raw.githubusercontent.com/Kelvinchan324/engineering-portfolio/main/assets/fyp-enclosure-cad.png" alt="FYP Scintillator and GM Counter Radiation Detector" width="100%" />
+      </a>
+      <br/><b>Radiation Detector &amp; PCB</b>
+      <br/><sub>KiCad PCB · SiPM <code>R²=0.948</code></sub>
+      <br/><sub><a href="https://github.com/Kelvinchan324/IonTrail-One">IonTrail-One</a> · <a href="https://github.com/Kelvinchan324/IonTrail-One/blob/main/paper/hkust-multifunctional-radiation-monitoring-2025.pdf">23p Paper</a></sub>
     </td>
     <td align="center" width="33%">
-      <a href="https://kelvinchan324.github.io/engineering-portfolio/#p12">
-        <img src="https://raw.githubusercontent.com/Kelvinchan324/engineering-portfolio/main/assets/cern-blimp-yolo.png" alt="CERN ALICE Cavern Blimp YOLOv8 Localization" width="100%" />
+      <a href="https://github.com/Kelvinchan324/CERN-Blimp-Detection">
+        <img src="https://raw.githubusercontent.com/Kelvinchan324/engineering-portfolio/main/assets/cern-blimp-yolo.png" alt="CERN ALICE Cavern Blimp Detection" width="100%" />
       </a>
-      <br/><sub><b>CERN ALICE Blimp</b> · 99.5% mAP@0.5</sub>
+      <br/><b>CERN ALICE Blimp &amp; Rover</b>
+      <br/><sub>YOLOv8 <code>99.5% mAP</code> · Mecanum</sub>
+      <br/><sub><a href="https://github.com/Kelvinchan324/CERN-Blimp-Detection">Repo &amp; 29p PDF</a> · <a href="https://cds.cern.ch/record/2908974">CERN CDS</a></sub>
+    </td>
+    <td align="center" width="33%">
+      <a href="https://kelvinchan324.github.io/engineering-portfolio/#p13">
+        <img src="https://raw.githubusercontent.com/Kelvinchan324/engineering-portfolio/main/assets/underwater-cad.png" alt="Underwater Pipeline Inspection Robot" width="100%" />
+      </a>
+      <br/><b>Underwater Pipe Robot</b>
+      <br/><sub>48 h Waterproof · 360° Camera</sub>
+      <br/><sub><a href="https://kelvinchan324.github.io/engineering-portfolio/#p13">CAD &amp; Test →</a></sub>
     </td>
   </tr>
 </table>
 
-- **Scintillator & GM Counter Radiation Detector (HKUST FYP):** Custom dual-ESP32 KiCad PCB (+600% display area in the same footprint, +180% battery life), TPU/PLA protective housing, and a directional SiPM plastic scintillator (`R² = 0.948`) on a ball-screw & yaw scanning stage.
-- **Aerial-Ground Robot 1 — Long-Range VTOL Delivery (*Meituan Champion*):** Hybrid VTOL (`3 kg` payload, `< 1 m × 1 m` takeoff), `70 kg` / `10 km/h` independent-steering carbon-fiber base (`22 Nm` geared steering modules), and a `±0.05 mm` stepper SCARA arm.
-- **Aerial-Ground Robot 2 — Outdoor Radiation Safety & Source Recovery:** `1 m × 1 m` 6-wheel independent-steering Mars-rover-inspired chassis (climbs up to `75°` slopes), 6-DOF AR4 recovery arm, and rack-and-pinion extendable drone scouting platform.
-- **Soft Composite Material Physics Rigs (HKUST Physics):** `600 N`-rated carbon-fiber frame for curing & shearing magnetically aligned soft composites inside a `10 T` electromagnet, plus a `5 L` optical-bench water-tank dual ball-screw shearing rig with stepper-switched polarimetry.
-- **CERN Shielded Mecanum Robot & Underwater Pipeline Crawler:** Omnidirectional Jetson Nano Mecanum robot with custom metal radiation-shielding enclosure for CERN accelerator caverns, and an adaptive timing-belt underwater pipe crawler (`360°` planetary camera head, `48 h` zero-leakage submerged validation).
+*Also on GitHub:* **[Interactive 3D Portfolio Repo](https://github.com/Kelvinchan324/kelvin-personal-website)** · **[Computational Physics — 3-Body & Trojan Orbits (PHYS 3142)](https://github.com/Kelvinchan324/PHYS3142_Final_project)**
 
 ---
 
-## Publications & Technical Reports
+## Awards, Teaching & Publications
 
-- **The Multifunctional Indoors Radiation Monitoring System: A Simple Physics Project for General Environmental and Radiation Measurements** — *HKUST BSc Physics Final Year Project (May 2025, 23 pp.)* · [Read PDF](https://github.com/Kelvinchan324/IonTrail-One/blob/main/paper/hkust-multifunctional-radiation-monitoring-2025.pdf)
-- **Advancements on Aerial Robotic Systems and Sensor Technologies for Future HEP Detectors** — *CERN EP R&D Summer Student Report (Sept 2024, 29 pp.)* · [CERN CDS:2908974](https://cds.cern.ch/record/2908974) · [Repo & PDF](https://github.com/Kelvinchan324/CERN-Blimp-Detection)
+<table>
+  <tr>
+    <td align="center" width="33%">
+      <img src="https://raw.githubusercontent.com/Kelvinchan324/kelvin-personal-website/main/dist/assets/awards/hku-deeptech100.webp" alt="HKU DEEPTECH100 Showcase" width="100%" />
+      <br/><sub><b>HKU DEEPTECH100 &amp; HKSTP Ideation</b></sub>
+    </td>
+    <td align="center" width="33%">
+      <img src="https://raw.githubusercontent.com/Kelvinchan324/kelvin-personal-website/main/dist/assets/events/hku-robotics-hackathon-2026.jpg" alt="HKU Robotics Hackathon 2026 Judging Panel" width="100%" />
+      <br/><sub><b>HKU Robotics Hackathon 2026 Judge</b></sub>
+    </td>
+    <td align="center" width="33%">
+      <img src="https://raw.githubusercontent.com/Kelvinchan324/kelvin-personal-website/main/dist/assets/events/kns-lion-dance-go2.webp" alt="ROBO-HIRE Live Robotics Show" width="100%" />
+      <br/><sub><b>ROBO-HIRE Live Hong Kong Demos</b></sub>
+    </td>
+  </tr>
+</table>
 
----
-
-## Awards & Honors
-
-- **HKU × HKSTP Ideation Funding** & **HKU DEEPTECH100** (2026) — ARGUS Supervised Multi-Robot Telepresence Platform
-- **Official Judging Panel** — Global Engineering Alliance / HKU Robotics Hackathon 2026
-- **Creativity Category Champion** — Meituan Low-Altitude Economy Intelligent Flight Management Challenge (2025) *(Aerial-Ground Integrated Logistics System)*
-- **Silver Award** — USEL–ASMPT Technology Award (2025) · **Honorary Mention** — AERC Manual Drone Racing Competition (2025)
-- **HKSAR Government Scholarships** — Reach Out Award (2025); Talent Development Scholarship (2021, 2022)
-- **Hong Kong & ABU Robocon** — HK Champion, Best Engineering & ABU Best Design Award ('21); HK 1st Runner-Up & Best Engineering Award ('22)
+- **Papers:** [HKUST Physics FYP — Radiation Monitoring System (2025, 23 pp.)](https://github.com/Kelvinchan324/IonTrail-One/blob/main/paper/hkust-multifunctional-radiation-monitoring-2025.pdf) · [CERN EP R&D — Aerial Robotics for HEP Detectors (2024, 29 pp., CDS:2908974)](https://cds.cern.ch/record/2908974)
+- **Competitions:** **Meituan Low-Altitude Economy** Creativity Champion ('25) · **Hong Kong & ABU Robocon** HK Champion, Best Engineering & ABU Best Design ('21), 1st Runner-Up & Best Engineering ('22) · **USEL–ASMPT** Silver ('25) · **AERC Drone Racing** Honorary Mention ('25)
+- **Funding & Scholarships:** **HKU × HKSTP Ideation** & **HKU DEEPTECH100** ('26) · **HKSAR Government Scholarships** — Reach Out ('25) & Talent Development ('21, '22)
 
 ---
 
