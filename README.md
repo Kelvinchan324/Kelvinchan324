@@ -167,7 +167,7 @@
   </tr>
 </table>
 
-*Also on GitHub:* **[Interactive 3D Portfolio Repo](https://github.com/Kelvinchan324/kelvin-personal-website)** · **[Computational Physics — 3-Body & Trojan Orbits (PHYS 3142)](https://github.com/Kelvinchan324/PHYS3142_Final_project)**
+*Also on GitHub:* **[Open Teaching Notes Database](https://github.com/Kelvinchan324/teaching-notes)** · **[Interactive 3D Portfolio Repo](https://github.com/Kelvinchan324/kelvin-personal-website)** · **[Computational Physics — 3-Body & Trojan Orbits (PHYS 3142)](https://github.com/Kelvinchan324/PHYS3142_Final_project)**
 
 ---
 
