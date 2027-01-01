@@ -16,7 +16,13 @@
 
 [![Explore Kelvin's Interactive 3D Robotics & Physics Universe](https://raw.githubusercontent.com/Kelvinchan324/kelvin-personal-website/main/docs/readme-media/home-universe.png)](https://kelvinchanchikit.com/)
 
+**Click the cosmic ring above to launch [kelvinchanchikit.com](https://kelvinchanchikit.com/) in 3D!**
+
 </div>
+
+- **Inner Ring (Atom · My Projects):** A photographic **CMS particle detector pit** surrounded by **8 interactive 3D robots** orbiting in real time alongside **ARGUS**, **YOLO Tracker**, **ENGG1101 Robot Arm**, and published research papers.
+- **Middle Ring (CERN Accelerator · My Journey):** A **CERN-inspired superconducting particle accelerator** winding through alpine mountains — tracing my 9-stop journey (`HKUST Robotics Team → HKO → HKUST Physics → CERN → DDC Academy → CityU → HKU → ROBO-HIRE → HKU RoboCPS Lab`).
+- **Outer Ring (Deep Space · My Life, Teaching & Awards):** A **Gargantua black hole, Saturn's rings, spiral galaxies, and shooting stars** hosting 20 stops across competitions, teaching, live Hong Kong robot shows, and research adventures.
 
 ---
 
